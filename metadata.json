@@ -1,0 +1,7 @@
+{
+  "name": "CyberGuard: Foundations of IS & Cybersecurity",
+  "description": "An interactive online training platform based on Dr. Virgil K. Afortor's curriculum, featuring comprehensive modules, progress tracking, and an integrated AI tutor for personalized learning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
